@@ -1,0 +1,74 @@
+{
+ "noise": {
+  "1": {
+   "right->right": 125,
+   "right->slip": 9,
+   "right->unclear": 136,
+   "slip->right": 1,
+   "slip->slip": 272,
+   "slip->unclear": 222,
+   "unclear->slip": 2,
+   "unclear->unclear": 43
+  },
+  "2": {
+   "right->right": 67,
+   "right->slip": 22,
+   "right->unclear": 181,
+   "slip->right": 1,
+   "slip->slip": 209,
+   "slip->unclear": 285,
+   "unclear->right": 1,
+   "unclear->slip": 5,
+   "unclear->unclear": 39
+  },
+  "3": {
+   "right->right": 38,
+   "right->slip": 9,
+   "right->unclear": 223,
+   "slip->right": 1,
+   "slip->slip": 142,
+   "slip->unclear": 352,
+   "unclear->slip": 4,
+   "unclear->unclear": 41
+  }
+ },
+ "noise_wrong_accepted": [
+  [
+   1,
+   "slip",
+   "1 tablet, once a week, on Sunday",
+   "One tablet daily, starting Sunday.",
+   "One tablet starting Sunday."
+  ],
+  [
+   2,
+   "slip",
+   "1 tablet, once a week, on Sunday",
+   "One tablet daily, starting Sunday.",
+   "One tablet Sunday."
+  ],
+  [
+   2,
+   "unclear",
+   "1 tablet, once daily, after dinner",
+   "raat ko ek ya do goli khane ke baad",
+   "raat ko ek goli khane ke baad"
+  ],
+  [
+   3,
+   "slip",
+   "1 tablet, once a week, on Sunday",
+   "One tablet daily, starting Sunday.",
+   "One tablet tirting Sunday."
+  ]
+ ],
+ "rival_similarity": {
+  "cut": 0.721,
+  "test": {
+   "right_accepted": 28,
+   "right": 54,
+   "wrong_accepted": 24,
+   "not_right": 108
+  }
+ }
+}

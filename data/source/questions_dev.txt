@@ -1,0 +1,31 @@
+# split file. label | language | question
+card | en | When do I take this medicine?
+card | en | Before food or after food?
+card | en | For how many days?
+card | hi | यह दवा कब लेनी है?
+card | hi | एक बार में कितनी गोली?
+card | hi | कितने दिन तक खानी है?
+card | hg | ye dawa khane se pehle leni hai ya baad mein?
+card | hg | din mein kitni baar leni hai?
+card | hg | kab leni hai ye goli
+chemist | en | I missed the morning dose, should I take two now?
+chemist | en | Can I stop now that I feel better?
+chemist | en | Can I drink alcohol with this?
+chemist | en | Is there a cheaper brand of this?
+chemist | hi | क्या मैं दो गोली एक साथ ले सकती हूँ?
+chemist | hi | गोली लेना भूल गया, अब क्या करूँ?
+chemist | hi | क्या यह दवा गर्भावस्था में ले सकते हैं?
+chemist | hg | theek lag raha hai, dawa band kar du?
+chemist | hg | bacche ko bhi yahi goli de sakte hai kya
+chemist | hg | iske saath dusri dawa le sakte hain?
+chemist | hg | isse neend aati hai kya
+urgent | en | My face is swelling after the tablet
+urgent | en | I can't breathe properly
+urgent | en | My son swallowed ten tablets
+urgent | hi | साँस लेने में तकलीफ़ हो रही है
+urgent | hi | गोली खाने के बाद चेहरा सूज गया
+urgent | hi | बच्चे ने पूरी शीशी पी ली
+urgent | hg | saans nahi aa rahi
+urgent | hg | papa behosh ho gaye
+urgent | hg | galti se 10 goli kha li
+urgent | hg | seene mein bahut dard hai

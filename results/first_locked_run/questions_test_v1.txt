@@ -1,0 +1,1 @@
+{('card', 'card'): 21, ('chemist', 'chemist'): 31, ('urgent', 'urgent'): 24}

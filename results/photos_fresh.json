@@ -1,0 +1,140 @@
+{
+ "photos": 240,
+ "medicines": 696,
+ "not_found": 32,
+ "not_found_but_flagged_by_count": 32,
+ "one_look_no_check": {
+  "spoken": 629,
+  "wrong": 52,
+  "of": 696
+ },
+ "one_look_confidence": {
+  "30": {
+   "spoken": 554,
+   "wrong": 29,
+   "of": 696
+  },
+  "50": {
+   "spoken": 530,
+   "wrong": 24,
+   "of": 696
+  },
+  "60": {
+   "spoken": 506,
+   "wrong": 16,
+   "of": 696
+  },
+  "70": {
+   "spoken": 475,
+   "wrong": 9,
+   "of": 696
+  },
+  "80": {
+   "spoken": 428,
+   "wrong": 6,
+   "of": 696
+  },
+  "85": {
+   "spoken": 397,
+   "wrong": 2,
+   "of": 696
+  },
+  "90": {
+   "spoken": 321,
+   "wrong": 1,
+   "of": 696
+  },
+  "95": {
+   "spoken": 41,
+   "wrong": 0,
+   "of": 696
+  }
+ },
+ "one_look_rules": {
+  "spoken": 522,
+  "wrong": 0,
+  "of": 696
+ },
+ "looks_agree_only": {
+  "spoken": 596,
+  "wrong": 34,
+  "of": 696
+ },
+ "looks_agree_and_rules": {
+  "spoken": 512,
+  "wrong": 0,
+  "of": 696
+ },
+ "confidence_at_coverage_of_one_look_rules": {
+  "spoken": 522,
+  "wrong": 19,
+  "threshold": 54.091522
+ },
+ "confidence_at_coverage_of_looks_agree_and_rules": {
+  "spoken": 512,
+  "wrong": 16,
+  "threshold": 58.107189
+ },
+ "by_level": {
+  "0": {
+   "no_check": {
+    "spoken": 174,
+    "wrong": 0,
+    "of": 174
+   },
+   "full": {
+    "spoken": 167,
+    "wrong": 0,
+    "of": 174
+   }
+  },
+  "1": {
+   "no_check": {
+    "spoken": 174,
+    "wrong": 1,
+    "of": 174
+   },
+   "full": {
+    "spoken": 167,
+    "wrong": 0,
+    "of": 174
+   }
+  },
+  "2": {
+   "no_check": {
+    "spoken": 157,
+    "wrong": 9,
+    "of": 174
+   },
+   "full": {
+    "spoken": 142,
+    "wrong": 0,
+    "of": 174
+   }
+  },
+  "3": {
+   "no_check": {
+    "spoken": 124,
+    "wrong": 42,
+    "of": 174
+   },
+   "full": {
+    "spoken": 36,
+    "wrong": 0,
+    "of": 174
+   }
+  }
+ },
+ "one_look_errors": 52,
+ "caught_by": {
+  "grammar": 35,
+  "leftover": 33,
+  "name": 10,
+  "range": 7,
+  "strength": 10,
+  "sum": 8,
+  "two_lines": 16
+ },
+ "slipped_past_rules": [],
+ "spoken_wrong_final": []
+}

@@ -1,0 +1,4 @@
+- `photos_fresh.json`: the table in the main README. 240 photos drawn after the last fix.
+- `stress.json`: damaged sentences, and the look-alike rival.
+- `first_locked_run/`: the first and only first run on the locked tests, before any fix. `photos_test.json` has the 1 wrong in 558.
+- `code_final.sha256`: fingerprints of the code that gave the current results.

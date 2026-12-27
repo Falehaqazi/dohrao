@@ -1,0 +1,3 @@
+test-020 slip -> unclear | 1 tablet, once a week, on Sunday | One tablet daily, starting Sunday.
+      [('gap', 'different', '7', '1')] ['two answers for every_days: 1 and 7']
+{('right', 'right'): 54, ('slip', 'slip'): 98, ('unclear', 'unclear'): 9, ('slip', 'unclear'): 1}

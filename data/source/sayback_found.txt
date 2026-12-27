@@ -1,0 +1,49 @@
+# Phrases copied from public Hindi pages that explain prescription codes to patients.
+# Not written by the author of the checker. Read on 27 December 2026.
+# expected meaning | phrase | page
+times=2 | दिन में दो बार | patrika.com
+hours=12 | हर 12 घंटे के अंतर पर | patrika.com
+slots=morning,night food=after | सुबह नाश्ते या खाने के बाद और रात को खाने के बाद | patrika.com
+times=3 | दिन में तीन बार | patrika.com
+hours=8 | हर 8 घंटे में एक बार | patrika.com
+need | जब जरूरत हो तब | patrika.com
+need | सिर्फ जरूरत पड़ने पर ही लेनी है | patrika.com
+slots=bed | रात को सोते समय | patrika.com
+slots=bed | रात को सोने से ठीक पहले | patrika.com
+times=1 | दिन में सिर्फ एक बार | patrika.com
+slots=morning food=before | रोज सुबह खाली पेट | patrika.com
+times=4 | दिन में चार बार | patrika.com
+hours=6 | हर 6 घंटे के अंतर पर | patrika.com
+times=1 | दिन में एक बार | rungtahospital.com
+need | जरूरत पड़ने पर | rungtahospital.com
+slots=morning,night | सुबह एक, दोपहर में नहीं, रात को एक | rungtahospital.com
+times=1 | दिन में एक बार होता है | vhoriginal.com
+slots=bed | सोते समय | vhoriginal.com
+weekly=2 | हफ्ते में दो बार होता है | vhoriginal.com
+need | जरूरत के मुताबिक होता है | vhoriginal.com
+food=before | भोजन से पहले | vhoriginal.com
+gap=1 | प्रतिदिन है | vhoriginal.com
+gap=2 | एक दिन छोड़कर | vhoriginal.com
+hours=1 | हर घंटे होता है | vhoriginal.com
+food=before slots=morning | नाश्ते से पहले | vhoriginal.com
+slots=night | हर रात | vhoriginal.com
+gap=2 | दवा एक दिन छोड़ कर लेनी है | vhoriginal.com
+times=4 | दवा दिन में चार बार, चार-चार घण्टे के अंतर से लेनी है | vhoriginal.com
+times=2 | दिन में दो बार यानि 12 घण्टे के अंतर से दवा लेनी है | vhoriginal.com
+food=before slots=morning | सुबह नाश्ते के पहले | vhoriginal.com
+need | ज्यादा दर्द या तकलीफ बढ़ने पर ही लेना है | vhoriginal.com
+food=after | दवा भोजन के बाद लेनी है | vhoriginal.com
+slots=bed | दवा रात को सोने से पहले लेनी है | vhoriginal.com
+slots=morning | सुबह 1 गोली | drmate.in
+slots=noon | दोपहर को 1 गोली | drmate.in
+slots=morning,night | सुबह 1, रात को 1 गोली | drmate.in
+slots=morning,noon,night | सुबह, दोपहर और रात, 1-1 गोली | drmate.in
+slots=morning,noon,evening,night | सुबह, दोपहर, शाम और रात, 1-1 गोली | drmate.in
+slots=morning,night amount=1/2 | सुबह आधी, रात को आधी गोली | drmate.in
+uneven=1,1/2 | सुबह 1, रात को आधी गोली | drmate.in
+food=with | खाने के साथ | drmate.in
+days=30 | 1 महीने तक | drmate.in
+need | ज़रूरत होने पर | drmate.in
+weekly=1 | हफ़्ते में एक बार | drmate.in
+weekly=1 | हर रविवार | drmate.in
+times=2 amount=1 food=after days=5 | 1 गोली, दिन में दो बार, खाने के बाद, 5 दिन तक | drmate.in

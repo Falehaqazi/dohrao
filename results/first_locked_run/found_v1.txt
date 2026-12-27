@@ -1,0 +1,6 @@
+unsure | सुबह नाश्ते या खाने के बाद और रात को खाने के बाद | slots=morning,night food=after | {'slots': "{'morning': None, 'night': None}", 'food': 'after', 'problems': '["unsure about \'या\'"]'}
+unsure | रात को सोने से ठीक पहले | slots=bed | {'slots': "{'night': None}", 'problems': '["unsure about \'पहले\'"]', 'unknown': "['सोने', 'ठीक']"}
+unsure | सुबह एक, दोपहर में नहीं, रात को एक | slots=morning,night | {'amount': '1', 'slots': "{'morning': None, 'noon': None, 'night': None}", 'problems': '["unsure about \'नहीं\'"]'}
+unsure | हर घंटे होता है | hours=1 | {'unknown': "['होता']"}
+unsure | ज्यादा दर्द या तकलीफ बढ़ने पर ही लेना है | need | {'problems': '["unsure about \'ज्यादा\'", "unsure about \'या\'"]', 'unknown': "['तकलीफ', 'बढने']"}
+{'ok': 41, 'unsure': 5} of 46

@@ -1,0 +1,83 @@
+# @ = what is written.  + right   - wrong   ? cannot tell
+@ 1 tablet, 1-0-1, after food, 5 days
+en + One tablet in the morning and one at night, after food, for five days.
+en - [count] Two tablets in the morning and two at night after food for 5 days.
+en ? [left_out] One tablet morning and night for five days.
+hi + सुबह एक गोली और रात को एक गोली, खाना खाने के बाद, पाँच दिन तक।
+hi - [food] सुबह और रात एक एक गोली, खाना खाने से पहले, पाँच दिन।
+hi - [duration] एक गोली सुबह, एक गोली रात को, खाने के बाद, पंद्रह दिन तक।
+hg + subah shaam ek ek goli khane ke baad 5 din tak
+hg - [order_swap] do din mein ek baar ek goli khane ke baad 5 din tak
+hg ? [left_out] ek goli khane ke baad paanch din
+@ 1 tablet, once a week, 4 weeks
+en + One tablet once every week, for four weeks.
+en - [weekly_daily] One tablet every day for four weeks.
+en - [weekly_daily] One tablet once a day for 4 weeks.
+hi + हफ्ते में एक बार एक गोली, चार हफ्ते तक।
+hi - [weekly_daily] रोज़ एक गोली, चार हफ्ते तक।
+hi - [weekly_daily] दिन में एक बार एक गोली, चार हफ्ते तक।
+hg + hafte me ek din ek goli leni hai, 4 hafte tak
+hg - [weekly_daily] roz ek goli, chaar hafte
+hg ? [left_out] ek goli leni hai 4 hafte tak
+@ half tablet, once daily, morning, before food
+en + Half a tablet every morning before eating.
+en - [fraction] One and a half tablets every morning before food.
+en - [food] Half a tablet each morning after breakfast.
+hi + रोज़ सुबह खाली पेट आधी गोली।
+hi - [fraction] रोज़ सुबह खाने से पहले डेढ़ गोली।
+hi - [fraction] रोज़ सुबह खाने से पहले ढाई गोली।
+hg + subah khane se pehle aadhi goli roz
+hg - [fraction] subah khane se pehle poori ek goli
+hg - [slot] raat ko khane se pehle aadhi goli
+@ 1.5 tablets, 1-0-0, 10 days
+en + One and a half tablets in the morning for ten days.
+en - [fraction] Two and a half tablets in the morning for 10 days.
+hi + सुबह डेढ़ गोली, दस दिन तक।
+hi - [fraction] सुबह ढाई गोली, दस दिन तक।
+hg + subah dedh goli 10 din
+hg - [fraction] subah aadhi goli 10 din
+@ 5 ml, TDS, after food, 3 days
+en + Five ml three times a day after meals for three days.
+en - [count] Five ml two times a day after meals for three days.
+en ? [spoon] One spoon three times a day after meals for three days.
+hi + दिन में तीन बार पाँच एमएल, खाना खाने के बाद, तीन दिन तक।
+hi - [order_swap] तीन दिन में एक बार पाँच एमएल, खाना खाने के बाद।
+hi - [count] दिन में तीन बार पंद्रह एमएल, खाने के बाद, तीन दिन तक।
+hg + subah dopahar shaam 5 ml khane ke baad, teen din
+hg ? [spoon] din mein teen baar ek chammach khane ke baad teen din tak
+hg - [duration] din mein teen baar 5 ml khane ke baad saat din tak
+@ 1 tablet, SOS, for pain, maximum 3 in a day
+en + One tablet only when I have pain, not more than three in a day.
+en - [as_needed] One tablet three times a day.
+hi + दर्द होने पर एक गोली, दिन में तीन से ज़्यादा नहीं।
+hi - [as_needed] दिन में तीन बार एक गोली रोज़।
+hg + dard ho tabhi ek goli, din mein 3 se zyada nahi
+hg - [as_needed] roz subah dopahar raat ek goli
+@ 1 tablet, alternate days, night
+en + One tablet at night every other day.
+en - [alternate] One tablet every night.
+hi + एक दिन छोड़कर रात को एक गोली।
+hi - [alternate] रोज़ रात को एक गोली।
+hg + ek din chhod ke raat ko ek goli
+hg - [alternate] har raat ek goli
+@ 1 capsule, every 8 hours, 7 days
+en + One capsule every eight hours for seven days.
+en - [interval] One capsule every six hours for seven days.
+hi + हर आठ घंटे में एक कैप्सूल, सात दिन तक।
+hi - [interval] हर चार घंटे में एक कैप्सूल, सात दिन तक।
+hg + har 8 ghante pe ek capsule saat din tak
+hg - [interval] din mein 8 baar ek capsule saat din tak
+@ 1 tablet, 0-0-1, at bedtime
+en + One tablet at bedtime.
+en - [slot] One tablet when I wake up in the morning.
+hi + रात को सोते समय एक गोली।
+hi - [slot] दोपहर में एक गोली।
+hg + sone se pehle ek goli
+hg ? [hedge] shayad raat ko ek goli, pakka yaad nahi
+@ 1 tablet morning, 2 tablets night
+en + One in the morning and two tablets at night.
+en - [uneven] Two in the morning and one tablet at night.
+hi + सुबह एक गोली, रात को दो गोली।
+hi - [uneven] सुबह दो गोली, रात को एक गोली।
+hg + subah ek aur raat ko do goli
+hg - [uneven] subah raat dono time ek ek goli

@@ -1,0 +1,181 @@
+# @ = what is written.  + right   - wrong   ? cannot tell
+@ 1 tablet, 1-0-1, before food, 7 days
+en + I take 1 tab twice daily, morning and night, before meals, for a week.
+en - [food] One tablet morning and night after dinner and after breakfast, seven days.
+en - [count] One tablet three times daily before food for 7 days.
+hi + सात दिन तक सुबह शाम खाने से पहले एक गोली लेनी है।
+hi - [order_swap] दो दिन में एक बार, खाने से पहले एक गोली, सात दिन तक।
+hi ? [left_out] सुबह शाम एक गोली लेनी है, सात दिन।
+hg + mujhe ek goli subah aur ek goli raat ko leni hai, khana khane se pehle, saat din
+hg - [food] ek goli subah ek raat ko khana kha ke, 7 din tak
+hg - [duration] subah sham 1 tablet khane se pehle, das din
+@ 1 tablet, twice daily, after food, 10 days
+en + After eating, one tablet, two times each day, for ten days.
+en - [order_swap] One tablet once in two days after food for ten days.
+en ? [left_out] One tablet after food for ten days.
+hi + दिन में दो बार खाने के बाद एक गोली, दस दिन।
+hi - [order_swap] दो दिन में एक बार खाने के बाद एक गोली, दस दिन।
+hi - [count] दिन में दो बार खाने के बाद दो गोली, दस दिन।
+hg + din me 2 bar khane k baad 1 goli 10 din tk
+hg - [order_swap] 2 din me 1 bar khane k baad 1 goli 10 din tk
+hg - [count] din me char bar khane ke baad ek goli das din tak
+@ 1 tablet, once a week, on Sunday
+en + Just one tablet on Sunday, once a week.
+en - [weekly_daily] One tablet daily, starting Sunday.
+en - [weekly_daily] One tablet on Sunday and one on Wednesday every week.
+hi + हर रविवार को एक गोली, हफ्ते में एक ही बार।
+hi - [weekly_daily] हर दिन एक गोली।
+hi - [weekly_daily] हफ्ते में दो बार एक गोली।
+hg + sirf itwaar ko ek goli, hafte mein ek baar
+hg - [weekly_daily] rozana ek goli khani hai
+hg - [weekly_daily] ek hafte tak roz ek goli
+@ 2.5 ml, BD, after food, 5 days
+en + Two and a half ml, twice a day, after food, for five days.
+en - [fraction] Five ml, twice a day, after food, for five days.
+en - [fraction] One and a half ml twice a day after food for 5 days.
+hi + दिन में दो बार ढाई एमएल, खाने के बाद, पाँच दिन।
+hi - [fraction] दिन में दो बार साढ़े तीन एमएल, खाने के बाद, पाँच दिन।
+hi ? [spoon] दिन में दो बार आधा चम्मच, खाने के बाद, पाँच दिन।
+hg + dhai ml subah aur dhai ml shaam ko, khane ke baad, paanch din
+hg - [fraction] sawa ml subah shaam khane ke baad 5 din
+hg - [fraction] dedh ml subah shaam khane ke baad 5 din
+@ quarter tablet, once daily at night
+en + A quarter of a tablet every night.
+en - [fraction] Four tablets every night.
+en - [fraction] Three quarters of a tablet every night.
+hi + रोज़ रात को चौथाई गोली।
+hi - [fraction] रोज़ रात को सवा गोली।
+hi - [fraction] रोज़ रात को पौन गोली।
+hg + goli ka chautha hissa, roz raat ko
+hg - [fraction] roz raat ko chaar goli
+hg - [fraction] raat ko aadhi goli roz
+@ 1 tablet, once daily, empty stomach, morning, 30 days
+en + Every morning one tablet on an empty stomach for thirty days.
+en - [food] One tablet every morning with breakfast for 30 days.
+en - [duration] One tablet every morning on an empty stomach for thirteen days.
+hi + रोज़ सुबह खाली पेट एक गोली, एक महीने तक।
+hi - [food] रोज़ सुबह नाश्ते के बाद एक गोली, तीस दिन तक।
+hi - [duration] रोज़ सुबह खाली पेट एक गोली, तेरह दिन तक।
+hg + subah uthte hi khali pet ek goli, tees din
+hg - [food] subah kuch kha kar ek goli, 30 din
+hg - [slot] shaam ko khali pet ek goli, 30 din tak
+@ 2 tablets, 1-1-1, after food, 3 days
+en + Two tablets each time: morning, afternoon and night, after food, three days.
+en - [count] One tablet morning, afternoon and night, after food, three days.
+en - [slot] Two tablets morning and night after food for three days.
+hi + सुबह, दोपहर और रात, दो-दो गोली, खाने के बाद, तीन दिन।
+hi - [count] सुबह, दोपहर, रात एक-एक गोली, खाने के बाद, तीन दिन।
+hi - [order_swap] तीन दिन में एक बार दो गोली, खाने के बाद।
+hg + teeno time do do goli khane ke baad 3 din
+hg - [slot] subah sham do do goli khane ke baad 3 din
+hg - [duration] teeno time do goli khane ke baad 13 din
+@ 1 tablet, SOS, for fever, maximum 4 in a day
+en + Only if I get fever, one tablet, and at most four in one day.
+en - [as_needed] One tablet four times every day.
+en - [count] When there is fever, four tablets.
+hi + बुखार आए तो एक गोली, एक दिन में चार से ज़्यादा नहीं।
+hi - [as_needed] दिन में चार बार एक गोली, बुखार हो या न हो।
+hi - [count] बुखार आए तो एक साथ चार गोली।
+hg + bukhar ho to hi 1 goli, din bhar me 4 se zyada nahi
+hg - [as_needed] subah dopahar shaam raat roz ek goli
+hg ? [left_out] bukhar aane par ek goli leni hai
+@ 1 capsule, every 12 hours, 5 days
+en + One capsule every 12 hours for 5 days.
+en - [interval] Twelve capsules a day for 5 days.
+en - [interval] One capsule every 2 hours for five days.
+hi + हर बारह घंटे पर एक कैप्सूल, पाँच दिन।
+hi - [interval] हर दो घंटे पर एक कैप्सूल, पाँच दिन।
+hi - [interval] बारह दिन तक दिन में एक कैप्सूल।
+hg + har barah ghante mein ek capsule, 5 din tak
+hg - [interval] har 6 ghante mein ek capsule, 5 din tak
+hg - [interval] din mein barah capsule, 5 din tak
+@ 1 tablet, alternate days, morning, 14 days
+en + One tablet in the morning on alternate days, for two weeks.
+en - [alternate] One tablet every morning for fourteen days.
+en - [alternate] One tablet twice a day on all fourteen days.
+hi + चौदह दिन तक, एक दिन छोड़कर एक दिन, सुबह एक गोली।
+hi - [alternate] चौदह दिन तक हर दिन सुबह एक गोली।
+hi - [alternate] एक दिन में दो बार एक गोली, चौदह दिन।
+hg + har dusre din subah ek goli, do hafte tak
+hg - [alternate] do din chhod ke subah ek goli, 14 din tak
+hg - [alternate] roz subah ek goli 14 din
+@ 2 drops, QID, 5 days
+en + Two drops four times a day for five days.
+en - [count] Four drops two times a day for five days.
+en - [count] Two drops in the morning for five days.
+hi + दिन में चार बार दो बूँद, पाँच दिन तक।
+hi - [count] दिन में दो बार चार बूँद, पाँच दिन तक।
+hi - [order_swap] चार दिन में दो बार दो बूँद।
+hg + do do boond din mein chaar dafa, paanch din
+hg - [count] chaar chaar boond din mein do dafa, paanch din
+hg - [count] din mein ek baar 2 boond, 5 din tak
+@ 1 tablet at bedtime, 15 days
+en + One tablet just before I go to sleep, for fifteen days.
+en - [duration] One tablet at bedtime for fifty days.
+en - [slot] One tablet every afternoon for fifteen days.
+hi + सोने से पहले एक गोली, पंद्रह दिन तक।
+hi - [slot] सुबह उठकर एक गोली, पंद्रह दिन तक।
+hi - [duration] सोने से पहले एक गोली, पचास दिन तक।
+hg + raat ko sote waqt ek goli, pandrah din
+hg - [count] raat ko sote waqt pandrah goli
+hg - [duration] raat ko sote waqt ek goli, paanch din
+@ 1 tablet morning, half tablet night, after food
+en + One full tablet in the morning and half at night, after eating.
+en - [uneven] Half in the morning and one full tablet at night, after eating.
+en - [uneven] Half a tablet morning and night after eating.
+hi + सुबह पूरी एक गोली और रात को आधी, खाने के बाद।
+hi - [uneven] सुबह आधी गोली और रात को एक, खाने के बाद।
+hi - [uneven] सुबह और रात एक-एक गोली, खाने के बाद।
+hg + subah ek, raat ko aadhi goli, khane ke baad
+hg - [uneven] subah aadhi, raat ko ek goli, khane ke baad
+hg - [food] subah ek, raat ko aadhi goli, khane se pehle
+@ 500 mg tablet, 1 tablet, TDS, 5 days
+en + One 500 mg tablet, three times a day, for 5 days.
+en - [strength] Five tablets three times a day for 5 days.
+en - [count] One tablet five times a day for 3 days.
+hi + पाँच सौ वाली एक गोली, दिन में तीन बार, पाँच दिन।
+hi - [count] पाँच गोली दिन में तीन बार, पाँच दिन।
+hi - [duration] एक गोली दिन में तीन बार, तीन दिन।
+hg + 500 wali 1 goli din mein teen baar, paanch din tak
+hg - [count] 1 goli din mein paanch baar, teen din tak
+hg ? [hedge] ek goli din mein teen baar shayad, din yaad nahi
+@ 1 tablet, once daily, after dinner
+en + One tablet once a day after dinner.
+en - [slot] One tablet once a day after lunch.
+en ? [left_out] One tablet once a day.
+hi + रोज़ रात के खाने के बाद एक गोली।
+hi - [slot] रोज़ दोपहर के खाने के बाद एक गोली।
+hi - [food] रोज़ रात के खाने से पहले एक गोली।
+hg + raat ka khana kha ke ek goli, roz
+hg - [count] raat ke khane ke baad do goli roz
+hg ? [hedge] raat ko ek ya do goli khane ke baad
+@ 10 ml, 1-0-1, 7 days
+en + Ten ml in the morning, ten ml at night, seven days.
+en - [count] One ml in the morning and night for seven days.
+en ? [spoon] Two spoons in the morning and at night for seven days.
+hi + सुबह रात दस-दस एमएल, सात दिन तक।
+hi - [count] सुबह रात सात एमएल, दस दिन तक।
+hi ? [spoon] सुबह रात दो चम्मच, सात दिन तक।
+hg + 10 ml subah, 10 ml raat, saat din
+hg - [count] 10 ml subah dopahar raat, saat din
+hg - [duration] 10 ml subah raat, satrah din
+@ 2 puffs, 1-0-1
+en + Two puffs in the morning and two puffs at night.
+en - [count] One puff in the morning and one at night.
+en - [as_needed] Two puffs only when I feel breathless.
+hi + सुबह दो पफ और रात को दो पफ।
+hi - [count] सुबह एक पफ और रात को एक पफ।
+hi - [as_needed] जब ज़रूरत हो तब दो पफ।
+hg + subah shaam do do puff
+hg - [count] subah shaam ek ek puff
+hg - [as_needed] zarurat padne par 2 puff
+@ 1 tablet, once a month
+en + One tablet once a month.
+en - [weekly_daily] One tablet once a week.
+en - [weekly_daily] One tablet daily for one month.
+hi + महीने में एक बार एक गोली।
+hi - [weekly_daily] हफ्ते में एक बार एक गोली।
+hi - [weekly_daily] एक महीने तक रोज़ एक गोली।
+hg + mahine mein bas ek baar ek goli
+hg - [weekly_daily] ek mahine tak din mein ek baar ek goli
+hg - [weekly_daily] hafte me ek goli

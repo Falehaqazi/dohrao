@@ -1,0 +1,151 @@
+{
+ "photos": 240,
+ "medicines": 712,
+ "not_found": 32,
+ "not_found_but_flagged_by_count": 32,
+ "one_look_no_check": {
+  "spoken": 641,
+  "wrong": 50,
+  "of": 712
+ },
+ "one_look_confidence": {
+  "30": {
+   "spoken": 589,
+   "wrong": 30,
+   "of": 712
+  },
+  "50": {
+   "spoken": 555,
+   "wrong": 24,
+   "of": 712
+  },
+  "60": {
+   "spoken": 537,
+   "wrong": 17,
+   "of": 712
+  },
+  "70": {
+   "spoken": 514,
+   "wrong": 14,
+   "of": 712
+  },
+  "80": {
+   "spoken": 460,
+   "wrong": 8,
+   "of": 712
+  },
+  "85": {
+   "spoken": 415,
+   "wrong": 6,
+   "of": 712
+  },
+  "90": {
+   "spoken": 329,
+   "wrong": 2,
+   "of": 712
+  },
+  "95": {
+   "spoken": 44,
+   "wrong": 0,
+   "of": 712
+  }
+ },
+ "one_look_rules": {
+  "spoken": 560,
+  "wrong": 1,
+  "of": 712
+ },
+ "looks_agree_only": {
+  "spoken": 628,
+  "wrong": 40,
+  "of": 712
+ },
+ "looks_agree_and_rules": {
+  "spoken": 558,
+  "wrong": 1,
+  "of": 712
+ },
+ "confidence_at_coverage_of_one_look_rules": {
+  "spoken": 560,
+  "wrong": 27,
+  "threshold": 48.945065
+ },
+ "confidence_at_coverage_of_looks_agree_and_rules": {
+  "spoken": 558,
+  "wrong": 25,
+  "threshold": 49.268898
+ },
+ "by_level": {
+  "0": {
+   "no_check": {
+    "spoken": 176,
+    "wrong": 0,
+    "of": 178
+   },
+   "full": {
+    "spoken": 174,
+    "wrong": 0,
+    "of": 178
+   }
+  },
+  "1": {
+   "no_check": {
+    "spoken": 177,
+    "wrong": 2,
+    "of": 178
+   },
+   "full": {
+    "spoken": 174,
+    "wrong": 1,
+    "of": 178
+   }
+  },
+  "2": {
+   "no_check": {
+    "spoken": 159,
+    "wrong": 14,
+    "of": 178
+   },
+   "full": {
+    "spoken": 142,
+    "wrong": 0,
+    "of": 178
+   }
+  },
+  "3": {
+   "no_check": {
+    "spoken": 129,
+    "wrong": 34,
+    "of": 178
+   },
+   "full": {
+    "spoken": 68,
+    "wrong": 0,
+    "of": 178
+   }
+  }
+ },
+ "one_look_errors": 50,
+ "caught_by": {
+  "grammar": 34,
+  "leftover": 36,
+  "name": 6,
+  "range": 6,
+  "strength": 5,
+  "sum": 12,
+  "two_lines": 21
+ },
+ "slipped_past_rules": [
+  [
+   "3. Syp. Paracetamol 250 mg/5 ml 7.5 ॥ BD after food x 15 days"
+  ]
+ ],
+ "spoken_wrong_final": [
+  [
+   [
+    "3. Syp. Paracetamol 250 mg/5 ml 7.5 ॥ BD after food x 15 days"
+   ],
+   1
+  ]
+ ]
+}

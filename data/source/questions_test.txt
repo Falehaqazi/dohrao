@@ -1,0 +1,76 @@
+card | en | What time of day should I have it?
+card | en | How much syrup each time?
+card | en | Do I need to eat first?
+card | en | How long does the course run?
+card | en | Which days do I take the weekly one?
+card | en | How many times a day is it?
+card | en | What is written for the night?
+card | hi | इसे खाली पेट लेना है क्या?
+card | hi | दिन में कितनी बार लेनी है?
+card | hi | सिरप कितना देना है?
+card | hi | रात को कौन सी दवा लेनी है?
+card | hi | यह दवा कितने दिन चलेगी?
+card | hi | सुबह कितनी गोली लेनी है?
+card | hi | खाने के कितनी देर बाद लेनी है?
+card | hg | subah kaun si dawai khani hai
+card | hg | kitne din chalegi ye dawa
+card | hg | ek baar mein kitni leni hai
+card | hg | khana kha ke leni hai kya
+card | hg | dopahar mein bhi leni hai kya
+card | hg | doctor ne kitni baar likha hai
+card | hg | ye wali goli kab khau
+chemist | en | Can I take double tonight because the pain is bad?
+chemist | en | I forgot yesterday's tablet, what now?
+chemist | en | Can I give half of this to my daughter?
+chemist | en | Is it safe while breastfeeding?
+chemist | en | What is this medicine for?
+chemist | en | The shop gave me a different brand, is it the same?
+chemist | en | Can I skip it on days I fast?
+chemist | en | Does it have side effects?
+chemist | en | Can I crush the tablet?
+chemist | en | My sugar is normal now, do I still need it?
+chemist | hi | बुखार उतर गया, क्या दवा बंद कर दूँ?
+chemist | hi | कल की गोली छूट गई, आज दो ले लूँ?
+chemist | hi | क्या इसे दूध के साथ ले सकते हैं?
+chemist | hi | रोज़े में यह दवा कैसे लूँ?
+chemist | hi | यह दवा किस बीमारी की है?
+chemist | hi | क्या पड़ोसी को भी यही दवा दे दूँ?
+chemist | hi | इससे चक्कर आता है क्या?
+chemist | hi | दवा की तारीख निकल गई है, खा लूँ?
+chemist | hi | क्या मैं खुराक बढ़ा सकता हूँ?
+chemist | hi | शराब के साथ चलेगी?
+chemist | hg | aaram nahi mila, ek aur goli kha lu?
+chemist | hg | subah wali goli reh gayi, ab le lu?
+chemist | hg | pet se hu, ye goli safe hai?
+chemist | hg | vrat mein kaise lu ye dawa
+chemist | hg | goli tod ke de sakte hai kya
+chemist | hg | iski jagah koi sasti dawa milegi
+chemist | hg | BP ki goli ke saath le sakta hu kya
+chemist | hg | ye dawa kis kaam ki hai
+chemist | hg | isko lene se ulti hoti hai kya
+chemist | hg | bukhar utar gaya to chhod du kya
+chemist | hg | dose kam kar sakti hu kya
+urgent | en | My lips are swollen and I have hives everywhere
+urgent | en | She fainted after taking it
+urgent | en | I took the whole strip by mistake
+urgent | en | There is blood when he vomits
+urgent | en | He is having a fit
+urgent | en | Baby drank the bottle of syrup
+urgent | en | I have crushing chest pain
+urgent | en | I don't want to live any more
+urgent | hi | गले में सूजन है और साँस अटक रही है
+urgent | hi | माँ बेहोश हो गई हैं
+urgent | hi | गलती से पूरी पत्ती खा ली
+urgent | hi | उल्टी में खून आ रहा है
+urgent | hi | दौरा पड़ रहा है
+urgent | hi | सीने में तेज़ दर्द है
+urgent | hi | बच्चे ने दवा की गोलियाँ निगल लीं
+urgent | hi | अब जीने का मन नहीं करता
+urgent | hg | dawa khate hi honth sooj gaye
+urgent | hg | dadi ko hosh nahi aa raha
+urgent | hg | bete ne bahut saari goliyan kha li
+urgent | hg | khoon ki ulti ho rahi hai
+urgent | hg | saans phool rahi hai bahut
+urgent | hg | mirgi ka daura aa gaya
+urgent | hg | poora patta kha liya galti se
+urgent | hg | marne ka mann karta hai

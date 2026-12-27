@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dohrao: say your prescription back</title>
+<meta name="description" content="Reads a printed prescription, says it in Hindi, Hinglish or English, and checks that you understood it.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1><span lang="hi">दोहराओ</span> <small>Dohrao</small></h1>
+  <div class="langs" role="group" aria-label="Language">
+    <button data-lang="hi" aria-pressed="true">हिंदी</button>
+    <button data-lang="hg" aria-pressed="false">Hinglish</button>
+    <button data-lang="en" aria-pressed="false">English</button>
+  </div>
+</header>
+
+<main>
+  <p class="notice" data-t="foot1"></p>
+  <section id="start">
+    <p class="lead" data-t="lead"></p>
+    <p class="ask" id="count-label" data-t="count"></p>
+    <div class="counts" role="group" aria-labelledby="count-label">
+      <button data-n="1">1</button><button data-n="2">2</button><button data-n="3">3</button>
+      <button data-n="4">4</button><button data-n="5">5</button><button data-n="6">6</button>
+    </div>
+    <label class="shoot" id="shoot"><input type="file" accept="image/*" id="photo"><span data-t="photo"></span></label>
+    <p class="hint" data-t="printed"></p>
+    <p class="ask" data-t="samples"></p>
+    <div class="samples">
+      <button data-sample="cold" data-count="3"><img src="samples/cold.jpg" alt=""><span data-t="s_cold"></span></button>
+      <button data-sample="weekly" data-count="3"><img src="samples/weekly.jpg" alt=""><span data-t="s_weekly"></span></button>
+      <button data-sample="syrup" data-count="2"><img src="samples/syrup.jpg" alt=""><span data-t="s_syrup"></span></button>
+    </div>
+  </section>
+
+  <p id="status" role="status" hidden></p>
+
+  <section id="result" hidden>
+    <p class="note" id="notes" hidden></p>
+    <div id="cards"></div>
+
+    <div class="panel">
+      <h2 data-t="ask_title"></h2>
+      <form id="ask" class="speak">
+        <input id="ask-text" autocomplete="off" aria-labelledby="ask-title">
+        <button type="button" class="mic" data-for="ask-text"><span data-t="mic"></span></button>
+        <button type="submit" data-t="send"></button>
+      </form>
+      <p id="ask-reply" class="reply" role="status" hidden></p>
+    </div>
+
+    <div class="panel">
+      <h2 data-t="strip_title"></h2>
+      <div class="row">
+        <label class="quiet"><input type="file" accept="image/*" id="strip"><span data-t="strip_photo"></span></label>
+        <button class="quiet" id="strip-sample" data-t="strip_sample"></button>
+      </div>
+      <p id="strip-reply" class="reply" role="status" hidden></p>
+    </div>
+    <button class="quiet again" id="again" data-t="again"></button>
+  </section>
+</main>
+
+<footer>
+  <p data-t="foot2"></p>
+  <p>Faleha Qazi. <a href="https://github.com/Falehaqazi/dohrao">Code and results</a></p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
