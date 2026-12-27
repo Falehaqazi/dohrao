@@ -45,7 +45,11 @@ function start() {
       import(CDN + "pyodide@314.0.8/pyodide.mjs"), import(CDN + "tesseract.js@7.0.0/dist/tesseract.esm.min.js")]);
     const python = loadPyodide({ indexURL: CDN + "pyodide@314.0.8/" }).then(async (p) => {
       p.FS.mkdir("dohrao");
-      for (const f of FILES) p.FS.writeFile(`dohrao/${f}.py`, await (await fetch(`../dohrao/${f}.py`)).text());
+      for (const f of FILES) {
+        const file = await fetch(`../dohrao/${f}.py`);
+        if (!file.ok) throw new Error(`${f}.py did not load`);
+        p.FS.writeFile(`dohrao/${f}.py`, await file.text());
+      }
       return p.pyimport("dohrao.app");
     });
     [py, worker] = await Promise.all([python, tess.default.createWorker(["eng", "hin"])]);
