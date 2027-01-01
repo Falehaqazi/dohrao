@@ -12,11 +12,15 @@ A phone page that reads a printed prescription, says it in Hindi, Hinglish or En
 
 ## Try it
 
+The demo is at https://falehaqazi.github.io/dohrao/. Open it on a phone or a laptop and pick a sample.
+
+To run it yourself:
+
 ```
 python -m http.server 8000
 ```
 
-Open http://localhost:8000 and pick a sample. It needs the internet the first time, to load the text reader. The photo is read on the phone and is not uploaded. The Speak button uses the browser's own speech service, which may send the voice out.
+Then open http://localhost:8000. It needs the internet the first time, to load the text reader. The photo is read on the phone and is not uploaded. The Speak button uses the browser's own speech service, which may send the voice out.
 
 ## How it stays safe
 
